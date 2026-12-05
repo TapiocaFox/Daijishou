@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 27,
+  "revisionNumber": 28,
   "platform": {
     "name": "Nintendo Switch",
     "uniqueId": "switch",
@@ -207,6 +207,16 @@
       "description": "Supported extensions: nro, nso, nca, xci, nsp.",
       "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$",
       "amStartArguments": "-n org.benjisc.android/org.kenjinx.android.MainActivity\n -a org.kenjinx.android.LAUNCH_GAME\n -e bootPath {file.uri}\n",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "extra": ""
+    },
+    {
+      "name": "switch - Peanuts Native",
+      "uniqueId": "switch.dev.nxnative.android.peanuts",
+      "description": "Supported extensions: nup.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:nup)$",
+      "amStartArguments": "-n dev.nxnative.android.peanuts/.Launch\n -a android.intent.action.VIEW\n -d {file.uri}",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": false,
       "extra": ""
