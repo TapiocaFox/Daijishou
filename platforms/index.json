@@ -398,14 +398,14 @@
       "platformName": "Nintendo 3DS",
       "platformShortname": "3ds",
       "platformUniqueId": "3ds",
-      "revisionNumber": 23
+      "revisionNumber": 24
     },
     {
       "filename": "Nintendo64.json",
       "platformName": "Nintendo 64",
       "platformShortname": "n64",
       "platformUniqueId": "n64",
-      "revisionNumber": 18
+      "revisionNumber": 19
     },
     {
       "filename": "NintendoDS.json",

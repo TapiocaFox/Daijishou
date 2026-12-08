@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 23,
+  "revisionNumber": 24,
   "platform": {
     "name": "Nintendo 3DS",
     "uniqueId": "3ds",
@@ -109,6 +109,16 @@
       "description": "Supported extensions: 3ds, 3dsx, app, axf, cci, cxi, elf.",
       "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$",
       "amStartArguments": "-n io.github.mandarine3ds.mandarine/.activities.EmulationActivity\n -a android.intent.action.VIEW\n -d {file.uri}\n --activity-clear-task\n --activity-clear-top\n",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
+      "name": "3ds - Azahar RF",
+      "uniqueId": "3ds.io.github.rfandango.azahar",
+      "description": "Supported extensions: cci, cxi, zcci, zcxi.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|cci|cxi|bcci|bcxi|z3dsx|zcci|zcxi)$",
+      "amStartArguments": "-n io.github.rfandango.azahar/org.citra.citra_emu.activities.EmulationActivity\n -a android.intent.action.VIEW\n -d {file.uri}\n --activity-clear-task\n --activity-clear-top\n",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
       "extra": ""

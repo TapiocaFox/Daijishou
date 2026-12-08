@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 18,
+  "revisionNumber": 19,
   "platform": {
     "name": "Nintendo 64",
     "uniqueId": "n64",
@@ -80,6 +80,16 @@
       "description": "Supported extensions: bin, n64, ndd, u1, v64, z64.",
       "acceptedFilenameRegex": "^(.*)\\.(?:n64|v64|z64|zip|7z)$",
       "amStartArguments": "-n io.github.gopher64.gopher64/.SlintActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
+      "name": "n64 - Joey64",
+      "uniqueId": "n64.com.joeysretro.joey64",
+      "description": "Supported extensions: n64, ndd, u1, v64, z64.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:n64|v64|z64|zip|7z)$",
+      "amStartArguments": "-n com.joeysretro.joey64/.MainActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
       "extra": ""
