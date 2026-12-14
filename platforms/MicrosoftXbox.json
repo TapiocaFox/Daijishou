@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 7,
+  "revisionNumber": 8,
   "platform": {
     "name": "Microsoft - Xbox",
     "uniqueId": "xbox",
@@ -40,6 +40,26 @@
       "description": "Supported extensions: xiso, iso.",
       "acceptedFilenameRegex": "^(.*)\\.(?:xiso|iso)$",
       "amStartArguments": "-n com.rfandango.haku_x/.LauncherActivity\n -d {file.uri}",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
+      "name": "xbox - hakuX Advanced",
+      "uniqueId": "xbox.com.rfandango.haku_x.themes",
+      "description": "Supported extensions: xiso, iso.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:xiso|iso)$",
+      "amStartArguments": "-n com.rfandango.haku_x.themes/com.rfandango.haku_x.LauncherActivity\n -d {file.uri}",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
+      "name": "xbox - BoxForever",
+      "uniqueId": "xbox.io.github.wannamingo.boxforever",
+      "description": "Supported extensions: xiso, iso.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:xiso|iso)$",
+      "amStartArguments": "-n io.github.wannamingo.boxforever/com.rfandango.haku_x.LauncherActivity\n -d {file.uri}",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
       "extra": ""
