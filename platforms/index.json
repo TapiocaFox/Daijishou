@@ -328,7 +328,7 @@
       "platformName": "Microsoft - Xbox 360",
       "platformShortname": "xbox360",
       "platformUniqueId": "xbox360",
-      "revisionNumber": 9
+      "revisionNumber": 10
     },
     {
       "filename": "Moonlight.json",
@@ -461,7 +461,7 @@
       "platformName": "Nintendo - GameCube",
       "platformShortname": "gc",
       "platformUniqueId": "gc",
-      "revisionNumber": 20
+      "revisionNumber": 21
     },
     {
       "filename": "NintendoPokemonMini.json",
@@ -510,7 +510,7 @@
       "platformName": "Nintendo Wii",
       "platformShortname": "wii",
       "platformUniqueId": "wii",
-      "revisionNumber": 18
+      "revisionNumber": 19
     },
     {
       "filename": "NintendoWiiU.json",
@@ -524,14 +524,14 @@
       "platformName": "Nintendo WiiWare",
       "platformShortname": "wiiware",
       "platformUniqueId": "wiiware",
-      "revisionNumber": 10
+      "revisionNumber": 11
     },
     {
       "filename": "PICO8.json",
       "platformName": "PICO-8",
       "platformShortname": "pico8",
       "platformUniqueId": "pico8",
-      "revisionNumber": 12
+      "revisionNumber": 13
     },
     {
       "filename": "PalmOS.json",

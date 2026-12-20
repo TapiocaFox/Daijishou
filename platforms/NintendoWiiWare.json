@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 10,
+  "revisionNumber": 11,
   "platform": {
     "name": "Nintendo WiiWare",
     "uniqueId": "wiiware",
@@ -31,6 +31,16 @@
       "description": null,
       "acceptedFilenameRegex": "^(.*).(?:wad)$",
       "amStartArguments": "-n org.dolphinemu.dolphinemu/.ui.main.MainActivity\n -a android.intent.action.MAIN\n -e AutoStartFile {file.uri}",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
+      "name": "wiiware - Dolphin (Official - TV Activity)",
+      "uniqueId": "wiiware.org.dolphinemu.dolphinemu.tv",
+      "description": null,
+      "acceptedFilenameRegex": "^(.*).(?:wad)$",
+      "amStartArguments": "-n org.dolphinemu.dolphinemu/.ui.main.TVMainActivity\n -a android.intent.action.MAIN\n -e AutoStartFile {file.uri}",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
       "extra": ""

@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 12,
+  "revisionNumber": 13,
   "platform": {
     "name": "PICO-8",
     "uniqueId": "pico8",
@@ -46,6 +46,16 @@
       "description": "Supported extensions: p8, png.",
       "acceptedFilenameRegex": "^(.*)\\.(?:p8|png)$",
       "amStartArguments": "-n me.dt2dev.infinity/me.dt2dev.infinity.SchemeActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
+      "name": "pico8 - Pixl8",
+      "uniqueId": "pico8.be.codedreams.pixl8",
+      "description": "Supported extensions: p8, png.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:p8|png)$",
+      "amStartArguments": "-n be.codedreams.pixl8/.MainActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
       "killPackageProcesses": true,
       "killPackageProcessesWarning": true,
       "extra": ""

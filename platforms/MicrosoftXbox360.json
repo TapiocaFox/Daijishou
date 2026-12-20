@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 9,
+  "revisionNumber": 10,
   "platform": {
     "name": "Microsoft - Xbox 360",
     "uniqueId": "xbox360",
@@ -68,6 +68,16 @@
       "description": "",
       "acceptedFilenameRegex": "^(.*)\\.(?:iso)$",
       "amStartArguments": "-n xendroid.compose/.EmulatorHostActivity\n -e game_uri {file.uri}",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "extra": ""
+    },
+    {
+      "name": "xbox360 - xendroid+",
+      "uniqueId": "xbox360.xendroid.composee.fork",
+      "description": "",
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso)$",
+      "amStartArguments": "-n xendroid.compose.fork/xendroid.compose.EmulatorHostActivity\n -e game_uri {file.uri}",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": false,
       "extra": ""
