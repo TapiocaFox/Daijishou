@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 11,
+  "revisionNumber": 12,
   "platform": {
     "name": "Nintendo WiiWare",
     "uniqueId": "wiiware",
@@ -40,7 +40,7 @@
       "uniqueId": "wiiware.org.dolphinemu.dolphinemu.tv",
       "description": null,
       "acceptedFilenameRegex": "^(.*).(?:wad)$",
-      "amStartArguments": "-n org.dolphinemu.dolphinemu/.ui.main.TVMainActivity\n -a android.intent.action.MAIN\n -e AutoStartFile {file.uri}",
+      "amStartArguments": "-n org.dolphinemu.dolphinemu/.ui.main.TvMainActivity\n -a android.intent.action.MAIN\n -e AutoStartFile {file.uri}",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
       "extra": ""

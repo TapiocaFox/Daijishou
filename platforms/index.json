@@ -461,7 +461,7 @@
       "platformName": "Nintendo - GameCube",
       "platformShortname": "gc",
       "platformUniqueId": "gc",
-      "revisionNumber": 21
+      "revisionNumber": 22
     },
     {
       "filename": "NintendoPokemonMini.json",
@@ -510,7 +510,7 @@
       "platformName": "Nintendo Wii",
       "platformShortname": "wii",
       "platformUniqueId": "wii",
-      "revisionNumber": 19
+      "revisionNumber": 20
     },
     {
       "filename": "NintendoWiiU.json",
@@ -524,7 +524,7 @@
       "platformName": "Nintendo WiiWare",
       "platformShortname": "wiiware",
       "platformUniqueId": "wiiware",
-      "revisionNumber": 11
+      "revisionNumber": 12
     },
     {
       "filename": "PICO8.json",
