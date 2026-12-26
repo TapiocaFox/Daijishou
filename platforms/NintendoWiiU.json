@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 11,
+  "revisionNumber": 12,
   "platform": {
     "name": "Nintendo Wii U",
     "uniqueId": "wiiu",
@@ -29,8 +29,28 @@
       "name": "wiiu - CEMU",
       "uniqueId": "wiiu.info.cemu.Cemu",
       "description": null,
-      "acceptedFilenameRegex": "^(.*).(?:wua|wud|wux|rpx)$",
+      "acceptedFilenameRegex": "^(.*).(?:wua|wud|wux|rpx|wuhb|iso|elf)$",
       "amStartArguments": "-n info.cemu.cemu/.emulation.EmulationActivity\n -d {file.uri}\n --activity-clear-task\n --activity-clear-top\n",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
+      "name": "wiiu - WatermelonU",
+      "uniqueId": "wiiu.info.cemu.cemu.watermelonu",
+      "description": null,
+      "acceptedFilenameRegex": "^(.*).(?:wua|wud|wux|rpx|wuhb|iso|elf)$",
+      "amStartArguments": "-n info.cemu.cemu.watermelonu/info.cemu.cemu.emulation.EmulationActivity\n -d {file.uri}\n --activity-clear-task\n --activity-clear-top\n",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
+      "name": "wiiu - CEMU Plus",
+      "uniqueId": "wiiu.info.cemu.cemuplus",
+      "description": null,
+      "acceptedFilenameRegex": "^(.*).(?:wua|wud|wux|rpx|wuhb|iso|elf)$",
+      "amStartArguments": "-n info.cemu.cemuplus/info.cemu.cemu.emulation.EmulationActivity\n -d {file.uri}\n --activity-clear-task\n --activity-clear-top\n",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
       "extra": ""
