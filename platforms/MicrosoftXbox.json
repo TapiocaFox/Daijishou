@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 8,
+  "revisionNumber": 9,
   "platform": {
     "name": "Microsoft - Xbox",
     "uniqueId": "xbox",
@@ -95,11 +95,31 @@
       "extra": ""
     },
     {
+      "name": "xbox - RetroArch 64 - xemu",
+      "uniqueId": "xbox.ra64.xemu",
+      "description": "Supported extensions: bin.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso|chd|xiso|bin)$",
+      "amStartArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n -e ROM {file.path}\n -e LIBRETRO xemu\n -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
       "name": "xbox - RetroArch - hakuX-lr",
       "uniqueId": "xbox.ra.hakux",
       "description": "Supported extensions: bin.",
       "acceptedFilenameRegex": "^(.*)\\.(?:iso|chd)$",
       "amStartArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n -e ROM {file.path}\n -e LIBRETRO hakux-lr\n -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
+      "name": "xbox - RetroArch - xemu",
+      "uniqueId": "xbox.ra.xemu",
+      "description": "Supported extensions: bin.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso|chd|xiso|bin)$",
+      "amStartArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n -e ROM {file.path}\n -e LIBRETRO xemu\n -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg",
       "killPackageProcesses": true,
       "killPackageProcessesWarning": true,
       "extra": ""

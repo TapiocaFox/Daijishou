@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 1,
+  "revisionNumber": 2,
   "platform": {
     "name": "Ports",
     "uniqueId": "ports",
@@ -27,6 +27,26 @@
       "description": "Supported extensions: port",
       "acceptedFilenameRegex": "^(.*)\\.(?:port)$",
       "amStartArguments": "-n org.force9.starboard/.ui.game.GameActivity -e port_file {file.path}",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
+      "name": "ports - RetroArch 64 - Portux",
+      "uniqueId": "xbox.ra64.portux",
+      "description": "Supported extensions: gpe, zip, pnd, opk, ipk, deb, img, lfp, tar.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:gpe|zip|pnd|opk|ipk|deb|img|lfp|tar)$",
+      "amStartArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n -e ROM {file.path}\n -e LIBRETRO portux\n -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "extra": ""
+    },
+    {
+      "name": "xbox - RetroArch - Portux",
+      "uniqueId": "xbox.ra.portux",
+      "description": "Supported extensions: gpe, zip, pnd, opk, ipk, deb, img, lfp, tar.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:gpe|zip|pnd|opk|ipk|deb|img|lfp|tar)$",
+      "amStartArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n -e ROM {file.path}\n -e LIBRETRO portux\n -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg",
       "killPackageProcesses": true,
       "killPackageProcessesWarning": true,
       "extra": ""

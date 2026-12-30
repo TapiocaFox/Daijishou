@@ -321,7 +321,7 @@
       "platformName": "Microsoft - Xbox",
       "platformShortname": "xbox",
       "platformUniqueId": "xbox",
-      "revisionNumber": 8
+      "revisionNumber": 9
     },
     {
       "filename": "MicrosoftXbox360.json",
@@ -559,7 +559,7 @@
       "platformName": "Ports",
       "platformShortname": "ports",
       "platformUniqueId": "ports",
-      "revisionNumber": 1
+      "revisionNumber": 2
     },
     {
       "filename": "Quake.json",
@@ -699,7 +699,7 @@
       "platformName": "Sony PSP",
       "platformShortname": "psp",
       "platformUniqueId": "psp",
-      "revisionNumber": 17
+      "revisionNumber": 18
     },
     {
       "filename": "SonyPSPMinis.json",
@@ -720,7 +720,7 @@
       "platformName": "Sony PlayStation",
       "platformShortname": "psx",
       "platformUniqueId": "psx",
-      "revisionNumber": 17
+      "revisionNumber": 18
     },
     {
       "filename": "SonyPlayStation2.json",

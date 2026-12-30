@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 17,
+  "revisionNumber": 18,
   "platform": {
     "name": "Sony PSP",
     "uniqueId": "psp",
@@ -8,7 +8,9 @@
     "description": null,
     "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
     "scraperSourceList": [
-      "LIBRETRO:Sony - PlayStation Portable"
+      "LIBRETRO:Sony - PlayStation Portable",
+	  "DSESS:BOX_ART:TAGS(scraperKeywordNormalized,localeCountry):https://raw.githubusercontent.com/Jetup13/pspcovers/main/html/covers.html?dsess_selector=%5Bdata-name%3D%22{scraperKeywordNormalized}%22%5D%5Bdata-c%2A%3D%22%7C{localeCountry}%7C%22%5D&dsess_attribute=data-boxart&dsess_replacer=%20&dsess_replacer_value=%2520",
+	  "DSESS:BOX_ART:TAGS(scraperKeywordNormalized):https://raw.githubusercontent.com/Jetup13/pspcovers/main/html/covers.html?dsess_selector=%5Bdata-name%3D%22{scraperKeywordNormalized}%22%5D&dsess_attribute=data-boxart&dsess_replacer=%20&dsess_replacer_value=%2520"
     ],
     "boxArtAspectRatioId": 5,
     "useCustomBoxArtAspectRatio": true,
