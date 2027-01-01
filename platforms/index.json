@@ -433,7 +433,7 @@
       "platformName": "Nintendo - Game & Watch",
       "platformShortname": "gw",
       "platformUniqueId": "gw",
-      "revisionNumber": 8
+      "revisionNumber": 9
     },
     {
       "filename": "NintendoGameBoy.json",
