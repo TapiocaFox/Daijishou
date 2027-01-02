@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 10,
+  "revisionNumber": 11,
   "platform": {
     "name": "Microsoft - Xbox 360",
     "uniqueId": "xbox360",
@@ -78,6 +78,16 @@
       "description": "",
       "acceptedFilenameRegex": "^(.*)\\.(?:iso)$",
       "amStartArguments": "-n xendroid.compose.fork/xendroid.compose.EmulatorHostActivity\n -e game_uri {file.uri}",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "extra": ""
+    },
+    {
+      "name": "xbox360 - 360 Bones",
+      "uniqueId": "xbox360.app.bones360.emu",
+      "description": "",
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso)$",
+      "amStartArguments": "-n app.bones360.emu/jp.xenia.emulator.EmulatorActivity\n --es target {file.path}",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": false,
       "extra": ""
